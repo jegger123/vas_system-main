@@ -1,0 +1,4 @@
+
+*.vsidx
+.vs/*
+vas_system/vas_system/bin/*
